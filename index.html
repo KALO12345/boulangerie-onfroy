@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Boulangerie Onfroy · Artisan boulanger-pâtissier · Paris 3ᵉ</title>
+<meta name="description" content="Boulangerie Onfroy, artisan boulanger-pâtissier au 34 rue de Saintonge, Paris 3ᵉ. Baguette tradition, croissants, flan, brioche — tout est fait sur place. Du lundi au samedi dès 8h." />
+<meta name="theme-color" content="#1F3A6E" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B4D8C'/%3E%3Ctext x='16' y='23' font-size='18' font-family='Georgia,serif' font-weight='800' fill='%23FCFBF8' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E" />
+<meta property="og:type" content="business.business" />
+<meta property="og:title" content="Boulangerie Onfroy · Artisan boulanger-pâtissier · Paris 3ᵉ" />
+<meta property="og:description" content="La boulangerie bleue du haut Marais. Baguette tradition, croissants, flan, brioche — tout est fait sur place, rue de Saintonge." />
+<meta property="og:image" content="assets/facade.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="assets/facade.jpg" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Boulangerie Onfroy","description":"Artisan boulanger-pâtissier au 34 rue de Saintonge, Paris 3ᵉ. Baguette tradition, croissants, flan, brioche.","image":"assets/facade.jpg","telephone":"+33142775646","priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"34 Rue de Saintonge","addressLocality":"Paris","postalCode":"75003","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"19:45"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"13:15"}]}</script>
+<style>
+:root{
+  --farine:#FCFBF8; --farine-2:#F4F1E9;
+  --bleu:#2B4D8C; --marine:#1F3A6E; --bleu-clair:#9FB4DC;
+  --croute:#C98A3B; --croute-d:#A86E27; --mie:#E8D9BD;
+  --encre:#1C2434; --gris:#5A6378;
+  --line:rgba(31,58,110,.16);
+  --maxw:1320px; --gut:clamp(20px,5vw,44px);
+  --ease:cubic-bezier(.3,1.1,.4,1);
+  --ff-d:"Alfa Slab One",Georgia,serif; --ff-b:"Schibsted Grotesk",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--farine);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--ff-b);color:var(--encre);background:var(--farine);
+  font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{margin:0}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--bleu);color:#fff}
+:focus-visible{outline:3px solid var(--croute);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--gut)}
+
+/* store banne — rayures */
+.banne{height:14px;background:repeating-linear-gradient(90deg,var(--bleu) 0 46px,var(--farine) 46px 92px)}
+
+/* preloader */
+#pre{position:fixed;inset:0;z-index:9999;background:var(--bleu);display:grid;place-items:center;
+  transition:transform .65s var(--ease),visibility .65s}
+#pre.done{transform:translateY(-101%);visibility:hidden}
+#pre .t{font-family:var(--ff-d);color:var(--farine);font-size:clamp(1.6rem,6vw,3rem);letter-spacing:.02em}
+#pre .t span{display:inline-block;opacity:0;transform:translateY(16px);animation:pop .45s var(--ease) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#pre .t span{animation:none;opacity:1;transform:none}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;
+  padding:16px var(--gut);background:var(--farine);border-bottom:3px solid var(--marine);transition:padding .3s var(--ease)}
+.nav.sc{padding:10px var(--gut)}
+.nav .brand{font-family:var(--ff-d);font-size:1.15rem;color:var(--marine);line-height:1.1}
+.nav .brand small{display:block;font-family:var(--ff-b);font-weight:700;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--croute-d)}
+.nav-links{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--marine);position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--croute);transition:width .25s var(--ease)}
+.nav-links a:hover::after{width:100%}
+.nav .tel{background:var(--marine);color:var(--farine);padding:11px 20px;font-weight:800;font-size:.8rem;letter-spacing:.08em;
+  border:2px solid var(--marine);transition:.25s var(--ease)}
+.nav .tel:hover{background:var(--croute);border-color:var(--croute)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;width:42px;height:42px;align-items:flex-end;justify-content:center}
+.burger span{width:26px;height:3px;background:var(--marine);transition:.3s var(--ease)}
+.burger span:nth-child(2){width:17px}
+.burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:190;background:var(--farine);display:flex;flex-direction:column;justify-content:center;
+  padding:0 var(--gut);opacity:0;pointer-events:none;transition:.35s var(--ease)}
+.mm.open{opacity:1;pointer-events:auto}
+.mm a{font-family:var(--ff-d);font-size:clamp(1.9rem,8vw,3rem);color:var(--marine);padding:12px 0;border-bottom:2px solid var(--line)}
+@media(max-width:920px){.nav-links{display:none}.burger{display:flex}.nav .tel{display:none}}
+
+/* hero */
+.hero{padding:120px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,60px);align-items:center;
+  max-width:var(--maxw);margin:0 auto;padding:clamp(20px,4vw,50px) var(--gut) clamp(40px,6vw,70px)}
+.hero-txt .sur{display:inline-block;background:var(--croute);color:#fff;font-weight:800;font-size:.72rem;
+  letter-spacing:.22em;text-transform:uppercase;padding:7px 14px;transform:rotate(-1.5deg);margin-bottom:22px}
+.hero-txt h1{font-family:var(--ff-d);font-size:clamp(2.7rem,7.2vw,5.4rem);line-height:1.02;color:var(--marine);letter-spacing:.01em}
+.hero-txt h1 em{font-style:normal;color:var(--croute)}
+.hero-txt .pitch{font-size:1.08rem;color:var(--gris);max-width:46ch;margin:24px 0 32px}
+.hero-txt .pitch b{color:var(--encre)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:800;font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;
+  padding:16px 28px;background:var(--marine);color:var(--farine);border:2.5px solid var(--marine);
+  box-shadow:5px 5px 0 var(--mie);transition:.22s var(--ease)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--mie)}
+.btn.ghost{background:transparent;color:var(--marine);box-shadow:5px 5px 0 var(--bleu-clair)}
+.btn.ghost:hover{box-shadow:8px 8px 0 var(--bleu-clair)}
+.hero-img{position:relative}
+.hero-img .cadre{border:3px solid var(--marine);box-shadow:12px 12px 0 var(--bleu-clair);overflow:hidden}
+.hero-img .cadre img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-img .badge{position:absolute;top:-22px;right:-10px;background:var(--farine);border:3px solid var(--marine);
+  font-family:var(--ff-d);color:var(--marine);padding:10px 16px;font-size:.92rem;transform:rotate(3deg);box-shadow:5px 5px 0 var(--mie)}
+@media(max-width:880px){.hero{padding-top:96px}.hero-grid{grid-template-columns:1fr}.hero-img{order:-1}.hero-img .cadre img{aspect-ratio:4/2.9}
+  .hero-img .badge{top:auto;bottom:-18px;right:8px}}
+
+/* marquee étal */
+.etal{background:var(--marine);color:var(--farine);overflow:hidden;padding:13px 0;border-top:3px solid var(--marine);border-bottom:3px solid var(--marine)}
+.etal .tape{display:flex;gap:0;white-space:nowrap;width:max-content;animation:defile 30s linear infinite}
+.etal span{font-family:var(--ff-d);font-size:.95rem;letter-spacing:.06em;padding:0 18px}
+.etal i{font-style:normal;color:var(--croute);padding:0 4px}
+@keyframes defile{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.etal .tape{animation:none}}
+
+/* fournil */
+.sec{padding:clamp(70px,10vw,120px) 0}
+.shead{margin-bottom:clamp(30px,5vw,54px)}
+.shead .k{display:inline-block;background:var(--bleu);color:#fff;font-weight:800;font-size:.7rem;letter-spacing:.24em;
+  text-transform:uppercase;padding:6px 13px;transform:rotate(-1.2deg);margin-bottom:16px}
+.shead h2{font-family:var(--ff-d);font-size:clamp(2rem,5vw,3.2rem);color:var(--marine);line-height:1.05}
+.fournil{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.fournil .ph{border:3px solid var(--marine);box-shadow:-12px 12px 0 var(--mie);overflow:hidden}
+.fournil .ph img{width:100%;aspect-ratio:4/4.1;object-fit:cover}
+.fournil-txt p{color:var(--gris);max-width:56ch}
+.fournil-txt p b{color:var(--encre)}
+.fournil-txt .gros{font-size:clamp(1.2rem,2.4vw,1.45rem);line-height:1.5;color:var(--encre);font-weight:500;margin-bottom:18px}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.points div{border:2.5px solid var(--marine);padding:16px 18px;background:var(--farine);box-shadow:4px 4px 0 var(--bleu-clair)}
+.points b{display:block;font-family:var(--ff-d);font-weight:400;color:var(--marine);font-size:.98rem;margin-bottom:3px}
+.points span{font-size:.86rem;color:var(--gris)}
+@media(max-width:880px){.fournil{grid-template-columns:1fr}}
+@media(max-width:560px){.points{grid-template-columns:1fr}}
+
+/* l'étal — produits façon étiquettes */
+.vitrine{background:var(--farine-2);border-top:3px solid var(--marine);border-bottom:3px solid var(--marine)}
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,32px)}
+.prod{background:var(--farine);border:3px solid var(--marine);overflow:visible;position:relative;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease);box-shadow:6px 6px 0 rgba(31,58,110,.18)}
+.prod:hover{transform:rotate(-.6deg) translateY(-4px);box-shadow:10px 12px 0 rgba(31,58,110,.22)}
+.prod .im{overflow:hidden;border-bottom:3px solid var(--marine)}
+.prod img{width:100%;aspect-ratio:4/3.1;object-fit:cover;transition:transform .5s var(--ease)}
+.prod:hover img{transform:scale(1.05)}
+.prod .tag{position:absolute;top:-16px;left:14px;background:var(--croute);color:#fff;font-weight:800;
+  font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;transform:rotate(-2deg);box-shadow:3px 3px 0 rgba(31,58,110,.25)}
+.prod .in{padding:18px 20px 22px}
+.prod h3{font-family:var(--ff-d);font-weight:400;font-size:1.18rem;color:var(--marine);margin-bottom:6px}
+.prod p{margin:0;font-size:.92rem;color:var(--gris)}
+@media(max-width:920px){.prods{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.prods{grid-template-columns:1fr}}
+
+/* infos */
+.infos-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
+.hor{border:3px solid var(--marine);box-shadow:8px 8px 0 var(--mie);background:var(--farine)}
+.hor .hr{display:flex;justify-content:space-between;gap:12px;padding:13px 20px;border-bottom:2px solid var(--line);font-size:.97rem}
+.hor .hr:last-child{border-bottom:0}
+.hor .hr b{font-weight:800;color:var(--marine)}
+.hor .hr .h{font-weight:700}
+.hor .hr.off{background:var(--farine-2)}
+.hor .hr.off .h{color:var(--gris);font-style:italic;font-weight:500}
+.hor .hr.demi .h{color:var(--croute-d)}
+.icoords{margin-top:24px;display:grid;gap:9px;font-size:1rem}
+.icoords a{font-weight:800;color:var(--marine);border-bottom:3px solid var(--croute)}
+.imap{border:3px solid var(--marine);box-shadow:-8px 8px 0 var(--bleu-clair);min-height:380px;height:100%}
+.imap iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(1) contrast(1.05)}
+@media(max-width:880px){.infos-grid{grid-template-columns:1fr}.imap{min-height:300px}}
+
+/* bandeau final */
+.fin{background:var(--bleu);color:#fff;text-align:center;padding:clamp(56px,8vw,96px) var(--gut)}
+.fin h2{font-family:var(--ff-d);font-size:clamp(1.9rem,5.4vw,3.4rem);line-height:1.1}
+.fin h2 em{font-style:normal;color:var(--mie)}
+.fin p{color:var(--bleu-clair);max-width:52ch;margin:14px auto 30px}
+.fin .btn{background:var(--farine);color:var(--marine);border-color:var(--farine);box-shadow:6px 6px 0 rgba(0,0,0,.25)}
+
+/* footer */
+footer{background:var(--marine);color:var(--bleu-clair);padding:38px 0;font-size:.9rem}
+footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer .fb{font-family:var(--ff-d);color:var(--farine);font-size:1.05rem}
+footer a:hover{color:var(--farine)}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .42s var(--ease),transform .42s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.07s}.rv.d2{transition-delay:.14s}.rv.d3{transition-delay:.21s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.prod,.prod img,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div class="t"><span style="animation-delay:.05s">Onfroy,</span> <span style="animation-delay:.22s">artisan</span> <span style="animation-delay:.39s">boulanger.</span></div></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Onfroy<small>Artisan boulanger · pâtissier</small></a>
+  <nav aria-label="Navigation principale">
+    <ul class="nav-links">
+      <li><a href="#fournil">Le fournil</a></li>
+      <li><a href="#etal">L'étal</a></li>
+      <li><a href="#infos">Horaires &amp; accès</a></li>
+    </ul>
+  </nav>
+  <a class="tel" href="tel:+33142775646">01 42 77 56 46</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div class="mm" id="mm">
+  <a href="#fournil">Le fournil</a>
+  <a href="#etal">L'étal</a>
+  <a href="#infos">Horaires &amp; accès</a>
+  <a href="tel:+33142775646">01 42 77 56 46</a>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <span class="sur rv">Rue de Saintonge · Paris 3ᵉ</span>
+        <h1 class="rv d1">Le pain sort<br />du four, <em>pas</em><br />du camion.</h1>
+        <p class="pitch rv d2"><b>Boulangerie Onfroy</b>, maison artisanale du haut Marais : baguette tradition pétrie
+        et cuite sur place, croissants au beurre, flan à la coupe. La devanture est bleue, la croûte est dorée,
+        et ça sent le four dès 8 heures.</p>
+        <div class="hero-cta rv d3">
+          <a class="btn" href="#etal">Voir l'étal</a>
+          <a class="btn ghost" href="#infos">Horaires &amp; accès</a>
+        </div>
+      </div>
+      <div class="hero-img rv d1">
+        <div class="cadre"><img src="assets/facade.jpg" alt="La façade bleue de la boulangerie Onfroy, rue de Saintonge" fetchpriority="high" /></div>
+        <span class="badge">Ouvert dès 8h</span>
+      </div>
+    </div>
+    <div class="banne" aria-hidden="true"></div>
+  </section>
+
+  <div class="etal-mq etal" aria-hidden="true">
+    <div class="tape">
+      <span>Baguette tradition <i>★</i></span><span>Croissant au beurre <i>★</i></span><span>Flan nature <i>★</i></span><span>Brioche <i>★</i></span><span>Pain au chocolat <i>★</i></span><span>Tarte aux pommes <i>★</i></span><span>Éclairs <i>★</i></span>
+      <span>Baguette tradition <i>★</i></span><span>Croissant au beurre <i>★</i></span><span>Flan nature <i>★</i></span><span>Brioche <i>★</i></span><span>Pain au chocolat <i>★</i></span><span>Tarte aux pommes <i>★</i></span><span>Éclairs <i>★</i></span>
+    </div>
+  </div>
+
+  <section class="sec" id="fournil">
+    <div class="wrap">
+      <div class="shead rv"><span class="k">Le fournil</span><h2>Une maison de quartier,<br />pour de vrai.</h2></div>
+      <div class="fournil">
+        <div class="ph rv"><img src="assets/rue.jpg" alt="La boutique vue depuis la rue de Saintonge, vélo appuyé contre la vitrine" loading="lazy" /></div>
+        <div class="fournil-txt">
+          <p class="gros rv d1">Ici on ne « point de vente » pas : on boulange. Pétrissage, façonnage,
+          cuisson — tout se passe derrière la boutique, et rien ne dort d'un jour sur l'autre.</p>
+          <p class="rv d2">La maison tient le 34 rue de Saintonge depuis 1965 — c'est écrit sur la façade. Les habitués viennent
+          pour la tradition bien cuite, les enfants pour le pain au chocolat, et tout le quartier
+          pour le flan — épais, vanillé, vendu à la part. Le samedi, on ferme à 13h15 : quand c'est fini, c'est fini.</p>
+          <div class="points rv d3">
+            <div><b>Fait sur place</b><span>Pétri, façonné et cuit dans le fournil, chaque matin</span></div>
+            <div><b>Artisan, vraiment</b><span>Une adresse indépendante, pas une franchise</span></div>
+            <div><b>Pâtisserie maison</b><span>Flan, tartes, éclairs et brioches du jour</span></div>
+            <div><b>Prix de quartier</b><span>Le plaisir quotidien reste sous la pièce de deux euros</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec vitrine" id="etal">
+    <div class="wrap">
+      <div class="shead rv"><span class="k">L'étal</span><h2>Les classiques de la vitrine</h2></div>
+      <div class="prods">
+        <article class="prod rv"><span class="tag">Le chouchou</span><div class="im"><img src="assets/flan.jpg" alt="Part de flan nature dans son papier" loading="lazy" /></div><div class="in"><h3>Le flan nature</h3><p>Épais, tremblant juste ce qu'il faut, à la vanille — la part qui ne survit pas au trajet du retour.</p></div></article>
+        <article class="prod rv d1"><span class="tag">Du matin</span><div class="im"><img src="assets/croissant.jpg" alt="Croissant au beurre bien doré" loading="lazy" /></div><div class="in"><h3>Le croissant au beurre</h3><p>Feuilletage croustillant, cœur moelleux, beurre franc. Cuit en fournées tout au long de la matinée.</p></div></article>
+        <article class="prod rv d2"><span class="tag">À la coupe</span><div class="im"><img src="assets/patisseries.jpg" alt="La vitrine de pâtisseries : flans, tartes et quiches" loading="lazy" /></div><div class="in"><h3>Tartes &amp; quiches</h3><p>Tarte aux pommes, quiches du déjeuner, parts généreuses — la vitrine change avec les saisons.</p></div></article>
+        <article class="prod rv"><span class="tag">L'après-midi</span><div class="im"><img src="assets/viennoiseries.jpg" alt="Viennoiseries en vitrine : chaussons et croissants aux amandes" loading="lazy" /></div><div class="in"><h3>Viennoiseries</h3><p>Pains au chocolat, chaussons, croissants aux amandes : la deuxième raison de repasser dans la journée.</p></div></article>
+        <article class="prod rv d1"><span class="tag">Le rayon pain</span><div class="im"><img src="assets/pains.jpg" alt="La vitrine à pains de la boulangerie" loading="lazy" /></div><div class="in"><h3>Pains du jour</h3><p>Tradition, pains spéciaux et grosses pièces à partager — bien cuits, comme il se doit.</p></div></article>
+        <article class="prod rv d2"><span class="tag">À deux pas</span><div class="im"><img src="assets/facade.jpg" alt="La façade bleue de la boulangerie Onfroy" loading="lazy" /></div><div class="in"><h3>La boutique bleue</h3><p>Entre République et le carreau du Temple — vous la reconnaîtrez de loin, c'est la bleue.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="infos">
+    <div class="wrap">
+      <div class="shead rv"><span class="k">Horaires &amp; accès</span><h2>On enfourne dès 8h.</h2></div>
+      <div class="infos-grid">
+        <div>
+          <div class="hor rv">
+            <div class="hr"><b>Lundi — Vendredi</b><span class="h">8h — 19h45</span></div>
+            <div class="hr demi"><b>Samedi</b><span class="h">8h — 13h15</span></div>
+            <div class="hr off"><b>Dimanche</b><span class="h">Fermé</span></div>
+          </div>
+          <div class="icoords rv d1">
+            <span>34 rue de Saintonge, 75003 Paris</span>
+            <span>Métro Filles du Calvaire ou Temple</span>
+            <a href="tel:+33142775646">01 42 77 56 46</a>
+          </div>
+        </div>
+        <div class="imap rv d1">
+          <iframe title="Plan d'accès — Boulangerie Onfroy, 34 rue de Saintonge, Paris 3ᵉ" src="https://www.google.com/maps?q=34+Rue+de+Saintonge,+75003+Paris&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fin">
+    <h2 class="rv">Le meilleur moment ?<br /><em>Quand c'est encore tiède.</em></h2>
+    <p class="rv d1">Pas de commande en ligne, pas d'application : on pousse la porte bleue, on dit bonjour, et on repart avec le pain du jour.</p>
+    <a class="btn rv d2" href="https://www.google.com/maps?q=34+Rue+de+Saintonge,+75003+Paris">Nous trouver</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <span class="fb">Boulangerie Onfroy</span>
+    <span>34 rue de Saintonge, Paris 3ᵉ · <a href="tel:+33142775646">01 42 77 56 46</a></span>
+    <span>Lun–Ven 8h–19h45 · Sam 8h–13h15</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var pre = document.getElementById('pre');
+  window.addEventListener('load', function(){ setTimeout(function(){ pre.classList.add('done'); }, 750); });
+  setTimeout(function(){ pre.classList.add('done'); }, 2300);
+
+  var nav = document.getElementById('nav');
+  var onScroll = function(){ nav.classList.toggle('sc', window.scrollY > 30); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  var burger = document.getElementById('burger'), mm = document.getElementById('mm');
+  burger.addEventListener('click', function(){
+    var open = mm.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+  });
+  mm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+    mm.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+  }); });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
